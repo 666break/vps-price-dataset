@@ -1,8 +1,8 @@
 position,provider,plan_label,monthly_usd,renews_at_usd,type,source_url,site_read_date,rebuilt_at_utc
-1,OVHcloud,OVHcloud,4.54,4.54,plan,https://serverbudget.com/deal-1,2026-11-10,2026-11-10T04:24:38Z
-2,OVHcloud,OVHcloud,8.50,8.50,plan,https://serverbudget.com/deal-2,2026-11-10,2026-11-10T04:24:38Z
-3,OVHcloud,OVHcloud,12.32,12.32,plan,https://serverbudget.com/deal-3,2026-11-10,2026-11-10T04:24:38Z
-4,OVHcloud,OVHcloud,23.37,23.37,plan,https://serverbudget.com/deal-4,2026-11-10,2026-11-10T04:24:38Z
+1,OVHcloud,OVHcloud - VPS-1 2027,4.54,4.54,plan,https://serverbudget.com/deal-1,2026-11-10,2026-11-10T04:24:38Z
+2,OVHcloud,OVHcloud - VPS-2 2027,8.50,8.50,plan,https://serverbudget.com/deal-2,2026-11-10,2026-11-10T04:24:38Z
+3,OVHcloud,OVHcloud - VPS-3 2027,12.32,12.32,plan,https://serverbudget.com/deal-3,2026-11-10,2026-11-10T04:24:38Z
+4,OVHcloud,OVHcloud - VPS-4 2027,23.37,23.37,plan,https://serverbudget.com/deal-4,2026-11-10,2026-11-10T04:24:38Z
 5,DigitalOcean,DigitalOcean - Basic 1 vCPU / 1 GiB,6.00,6.00,plan,https://www.digitalocean.com/pricing/droplets,2026-11-10,2026-11-10T04:24:38Z
 6,DigitalOcean,DigitalOcean - Basic 1 vCPU / 2 GiB,12.00,12.00,plan,https://www.digitalocean.com/pricing/droplets,2026-11-10,2026-11-10T04:24:38Z
 7,DigitalOcean,DigitalOcean - Basic 2 vCPU / 2 GiB,18.00,18.00,plan,https://www.digitalocean.com/pricing/droplets,2026-11-10,2026-11-10T04:24:38Z
