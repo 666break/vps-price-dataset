@@ -9,10 +9,10 @@ position,provider,plan_label,monthly_usd,renews_at_usd,type,source_url,site_read
 8,DigitalOcean,DigitalOcean - Basic 2 vCPU / 4 GiB - $24.00 /month,24.00,24.00,plan,https://www.digitalocean.com/pricing/droplets,2026-11-10,2026-11-10T04:24:38Z
 9,DigitalOcean,DigitalOcean - Basic 4 vCPU / 8 GiB - $48.00 /month,48.00,48.00,plan,https://www.digitalocean.com/pricing/droplets,2026-11-10,2026-11-10T04:24:38Z
 10,DigitalOcean,DigitalOcean - Basic 8 vCPU / 16 GiB - $96.00 /month,96.00,96.00,plan,https://www.digitalocean.com/pricing/droplets,2026-11-10,2026-11-10T04:24:38Z
-11,ScalaHosting,ScalaHosting - Build #1 - $22.46 /month,22.46,54.95,plan,https://www.scalahosting.com/vps-hosting,2026-11-10,2026-11-10T04:24:38Z
-12,ScalaHosting,ScalaHosting - Build #2 - $33.71 /month,33.71,96.95,plan,https://www.scalahosting.com/vps-hosting,2026-11-10,2026-11-10T04:24:38Z
-13,ScalaHosting,ScalaHosting - Build #3 - $52.46 /month,52.46,170.95,plan,https://www.scalahosting.com/vps-hosting,2026-11-10,2026-11-10T04:24:38Z
-14,ScalaHosting,ScalaHosting - Build #4 - $71.21 /month,71.21,244.95,plan,https://www.scalahosting.com/vps-hosting,2026-11-10,2026-11-10T04:24:38Z
+11,ScalaHosting,ScalaHosting - Build #1 - $22.46 /month,23.96,54.95,plan,https://www.scalahosting.com/managed-cloud-hosting.html,2026-12-13,2026-12-13T13:33:22Z
+12,ScalaHosting,ScalaHosting - Build #2 - $33.71 /month,35.96,96.95,plan,https://www.scalahosting.com/managed-cloud-hosting.html,2026-12-13,2026-12-13T13:33:22Z
+13,ScalaHosting,ScalaHosting - Build #3 - $52.46 /month,55.96,170.95,plan,https://www.scalahosting.com/managed-cloud-hosting.html,2026-12-13,2026-12-13T13:33:22Z
+14,ScalaHosting,ScalaHosting - Build #4 - $71.21 /month,75.96,244.95,plan,https://www.scalahosting.com/managed-cloud-hosting.html,2026-12-13,2026-12-13T13:33:22Z
 15,OVHcloud add-on,OVHcloud add-on - Premium automatic backup - From $1.40 /month,1.40,1.40,add-on,https://serverbudget.com/deal-5,2026-11-10,2026-11-10T04:24:38Z
 16,OVHcloud add-on,OVHcloud add-on - Snapshots - From $0.40 /month,0.40,0.40,add-on,https://serverbudget.com/deal-6,2026-11-10,2026-11-10T04:24:38Z
 17,Hostinger,Hostinger - KVM 1 - $6.49 /month,6.49,11.99,plan,https://www.hostinger.com/vps-hosting,2026-12-13,2026-12-13T13:09:13Z
