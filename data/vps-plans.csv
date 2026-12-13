@@ -15,3 +15,9 @@ position,provider,plan_label,monthly_usd,type,source_url,site_read_date,rebuilt_
 14,ScalaHosting,ScalaHosting - Build #4 - $71.21 /month,71.21,plan,https://www.scalahosting.com/vps-hosting,2026-11-10,2026-11-10T04:24:38Z
 15,OVHcloud add-on,OVHcloud add-on - Premium automatic backup - From $1.40 /month,1.40,add-on,https://serverbudget.com/deal-5,2026-11-10,2026-11-10T04:24:38Z
 16,OVHcloud add-on,OVHcloud add-on - Snapshots - From $0.40 /month,0.40,add-on,https://serverbudget.com/deal-6,2026-11-10,2026-11-10T04:24:38Z
+17,Hostinger,Hostinger - KVM 1 - $6.49 /month,6.49,plan,https://www.hostinger.com/vps-hosting,2026-12-13,2026-12-13T13:09:13Z
+18,Bluehost,Bluehost - NVMe 2 - $4.49 /month,4.49,plan,https://www.bluehost.com/hosting/vps,2026-12-13,2026-12-13T13:09:13Z
+19,SiteGround,SiteGround - Jump Start (Cloud Hosting) - $100.00 /month,100.00,plan,https://www.siteground.com/cloud-hosting,2026-12-13,2026-12-13T13:09:13Z
+20,InMotion Hosting,InMotion Hosting - VPS 4 vCPU - $10.99 /month,10.99,plan,https://www.inmotionhosting.com/vps-hosting,2026-12-13,2026-12-13T13:09:13Z
+21,HostGator,HostGator - Snappy 1000 NVMe 2 - $6.99 /month,6.99,plan,https://www.hostgator.com/vps-hosting,2026-12-13,2026-12-13T13:09:13Z
+22,DreamHost,DreamHost - Stack 4 - $3.99 /month,3.99,plan,https://www.dreamhost.com/vps/,2026-12-13,2026-12-13T13:09:13Z
